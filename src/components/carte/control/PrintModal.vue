@@ -907,7 +907,7 @@ const scaleLineOptions = {
             label-visible
             hint="Ex : 1/25000 ou 25000"
             name="echelle-personnalisee"
-            :error-message="isCustomScaleInvalid ? 'Échelle invalide. Saisissez par exemple 1/25000.' : undefined"
+            :error-message="isCustomScaleInvalid ? 'Échelle invalide. Saisissez par exemple 2500 ou 1/2500 ou 1:2500.' : undefined"
           />
         </template>
         <DsfrSelect
