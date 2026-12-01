@@ -142,31 +142,12 @@ onMounted(() => {
   
   CRS.loadByDefault();
   map.setTarget(mapRef.value)
-  
-  // On ajoute une option d'accessibilité
-  const canvas = mapRef.value.getElementsByTagName('canvas')
-  if (canvas.length) {
-    canvas[0].tabIndex = 0
-  }
+
   if (props.mapId === mainMap) {
     mapStore.setMap(map)
   }
 })
 
-/**
- *  To focus on map and activate keyboard control.
- *  Trigerred on mouse over
- */
-const onFocusOnMap = () => {
-  // Si le focus est actuellement sur une balise <input> ou <select> ou sur la barre de recherche dépliée, on ne change pas de focus
-  var btn = document.querySelector("button[id^=GPSearchEngine-advanced-btn-]");
-  if (document.activeElement.tagName !== "INPUT" && 
-      document.activeElement.tagName !== "SELECT" && 
-      (!btn || btn.getAttribute("aria-expanded") !== "true")) {
-    mapRef.value.focus();
-  }
-}
-  
 const updateSize = () => {
   map.updateSize();
 }
@@ -184,7 +165,6 @@ defineExpose({
     :id="mapId"
     ref="mapRef"
     tabindex="0"
-    @mouseover="onFocusOnMap"
   >
     <slot />
   </div>
