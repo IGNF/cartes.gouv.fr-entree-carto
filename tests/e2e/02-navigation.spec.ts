@@ -43,4 +43,18 @@ test.describe('02-navigation', () => {
       await expect(page.locator('input.GPsearchInputText')).toBeFocused();
     });
   });
+
+  test('Le bouton "Accéder aux cartes" de la modale d\'accueil donne le focus à la carte', async ({ page }) => {
+    const main = new MainPage(page);
+    await main.goto();
+    await main.wait();
+
+    const welcomeButton = page.getByRole('button', { name: 'Accéder aux cartes' });
+    await expect(welcomeButton).toBeVisible();
+    await welcomeButton.focus();
+    await page.keyboard.press('Enter');
+
+    await expect(welcomeButton).toBeHidden();
+    await expect(page.locator('main #mainMap')).toBeFocused();
+  });
 });

@@ -15,6 +15,7 @@
           label: 'Accéder aux cartes',
           onClick () {
             modals.close('welcome')
+            focusMap()
           },
         },
         {
@@ -48,6 +49,22 @@ let modals = useModals();
 const route = useRoute();
 const isEmbedRoute = () => route.name === ROUTE_NAMES.EMBED;
 const isNotFoundRoute = () => route.name === ROUTE_NAMES.NOT_FOUND;
+
+import { useMapStore } from '@/stores/mapStore';
+const mapStore = useMapStore();
+
+/**
+ * Donne le focus à la carte quand on clique sur le bouton 
+ * "Accéder aux cartes" de la modale d'embarquement.
+ * Le focus-trap de DsfrModal restitue le focus à l'élément précédent
+ * dans un setTimeout(0) après le démontage : on passe donc après lui.
+ */
+const focusMap = async () => {
+  await nextTick();
+  setTimeout(() => {
+    mapStore.getMap()?.getTargetElement()?.focus();
+  }, 0);
+};
 
 const setUrl = (url) => {
   window.location.href = useBaseUrl() + url;
