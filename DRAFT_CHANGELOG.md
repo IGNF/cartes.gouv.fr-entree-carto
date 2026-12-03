@@ -6,6 +6,8 @@
 
 ### 🎉 Résumé
 
+Amelioration de la recherche du catalogue et de la barre de recherche. Mise en conformité de certains critères RGAA.
+
 ### 💥 Breaking changes
 
 ### 📖 Changelog
@@ -19,7 +21,7 @@
 - Import de données : des flux WMS/WMTS privé peuvent être importés si leur sécurisaton le permet (#1353)
 - Informations attributaires : un marker apparait à l'endroit selectionné (https://github.com/IGNF/geopf-extensions-openlayers/pull/607)
 - Navigation : contrainte de la navigation à l'emprise de la carte (#1364)
-- Header : Ajout des nouveaux services dans le header (#1377)
+- Header : Ajout des nouveaux services dans le header, commentés temporairement (#1377, #1391)
 - Impression : menu pour choisir une échelle d'impression (#1376)
 - Cartalog : amélioration de la recherche (#1348) (https://github.com/IGNF/geopf-extensions-openlayers/pull/657)
 - Espace personnel : avertissement avant l'enregistrement d'une carte si des croquis ou calculs affichés ne sont pas enregistrés (#1387)
