@@ -23,6 +23,7 @@
 - Impression : menu pour choisir une échelle d'impression (#1376)
 - Cartalog : amélioration de la recherche (#1348) (https://github.com/IGNF/geopf-extensions-openlayers/pull/657)
 - Espace personnel : avertissement avant l'enregistrement d'une carte si des croquis ou calculs affichés ne sont pas enregistrés (#1387)
+- Menu contextuel : ajout d'un bouton copier/coller devant les coordonnées renvoyées au clic droit (fix #1325, PR #1392)
 
 #### 🔥 [Obsolète]
 
@@ -40,6 +41,8 @@
 - Espace personnel : l'enregistrement d'une carte n'échoue plus lorsqu'elle contient un croquis enregistré sans paramètre visible ou grayscale (#1387)
 - Espace personnel : le nom de la carte est obligatoire, avec un message d'erreur explicite, et les boutons d'enregistrement ont des intitulés accessibles (RGAA) (#1387)
 - Formulaires : mise en conformité RGAA des formulaires présents sur l'interface cartographique (#1386)
+- Coordonnées de la souris : placement du marker fonctionnel dans tous les système de projections disponible (fix #1390, PR #1392)
+- Barre de recherche : correction de la recherche des glaciers dans la barre de recherche (#1392)
 
 #### 🔒 [Sécurité]
 
