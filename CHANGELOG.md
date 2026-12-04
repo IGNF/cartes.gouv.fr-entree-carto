@@ -4,6 +4,172 @@ Toutes les modifications notables apportées à ce projet sont documentées dans
 
 Le format est basé sur [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/) et ce projet respecte [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 🔖 version 1.0.23 - 04/12/2026
+
+### 🎉 Résumé
+
+Amelioration de la recherche du catalogue et de la barre de recherche. Mise en conformité de certains critères RGAA.
+
+### 💥 Breaking changes
+
+### 📖 Changelog
+
+#### ✨ [Ajout]
+
+- Recherche : possibilité de rechercher des coordonnées directement dans la barre de recherche simple (#1368)
+
+#### 🔨 [Evolution]
+
+- Import de données : des flux WMS/WMTS privé peuvent être importés si leur sécurisaton le permet (#1353)
+- Informations attributaires : un marker apparait à l'endroit selectionné (https://github.com/IGNF/geopf-extensions-openlayers/pull/607)
+- Navigation : contrainte de la navigation à l'emprise de la carte (#1364)
+- Header : Ajout des nouveaux services dans le header, commentés temporairement (#1377, #1391)
+- Impression : menu pour choisir une échelle d'impression (#1376)
+- Cartalog : amélioration de la recherche (#1348) (https://github.com/IGNF/geopf-extensions-openlayers/pull/657)
+- Espace personnel : avertissement avant l'enregistrement d'une carte si des croquis ou calculs affichés ne sont pas enregistrés (#1387)
+- Menu contextuel : ajout d'un bouton copier/coller devant les coordonnées renvoyées au clic droit (fix #1325, PR #1392)
+
+#### 🔥 [Obsolète]
+
+#### 🔥 [Suppression]
+
+#### 🐛 [Correction]
+
+- Menu contextuel : le marker d'adresse et coordonnées affiché au clic droit disparait quand on ferme le panel (#1352)
+- Import de couche : l'accès aux informations attributaires est possible sur les couches importées (https://github.com/IGNF/geopf-extensions-openlayers/pull/646)
+- Recherche avancée : controle de la validité des coordonnées saisis (#1365)
+- Itinéraire/Isochrone : utilisation de la ressource bdtopo-valhalla pour tous les cas d'utilisation itinéraire/isochrone (#1365)
+- Légendes : ajout description/alt pour image des légendes (RGAA) (#1276)
+- Navigation : ajout de liens d'évitement (contenu principal, navigation, recherche, pied de page) et d'une zone de contenu principal `<main>` (RGAA) (#1256)
+- Remontées d'anomalie : transmission des couches ajoutées à la carte au service d'anomalie (#1379)
+- Espace personnel : l'enregistrement d'une carte n'échoue plus lorsqu'elle contient un croquis enregistré sans paramètre visible ou grayscale (#1387)
+- Espace personnel : le nom de la carte est obligatoire, avec un message d'erreur explicite, et les boutons d'enregistrement ont des intitulés accessibles (RGAA) (#1387)
+- Formulaires : mise en conformité RGAA des formulaires présents sur l'interface cartographique (#1386)
+- Coordonnées de la souris : placement du marker fonctionnel dans tous les système de projections disponible (fix #1390, PR #1392)
+- Barre de recherche : correction de la recherche des glaciers dans la barre de recherche (#1392)
+
+#### 🔒 [Sécurité]
+
+- Authentification sécurisée (#1354)
+- Mise à jour version nginx (#1381)
+- Mise à jour version viteJs (#1382)
+
+---
+
+## 🔖 version 1.0.22 - 21/10/2026
+
+### 🎉 Résumé
+
+Ajout de nouveaux territoires dans les selecteur de territoires et évolutions sur l'espace personnel, le cartalogue et la gestion des fonctionnalités affichées sur l'interface.
+
+### 💥 Breaking changes
+
+### 📖 Changelog
+
+#### ✨ [Ajout]
+
+- Intégration Matomo IGN (#1322)
+- Territoires : ajout de nouveaux territoires au widget de selecteur de territoires (#1320)
+
+#### 🔨 [Evolution]
+
+- Espace personnel : fenêtre de confirmation avant suppression d'un document personnel (#1334)
+- Cartalogue: n’affiche plus les producteurs des cartes de base (#1327)
+- Stockage : mécanisme de nettoyage "fin" du localStorage mis en place (#1330)
+- Interface : nouveau mécanisme de gestion de la propriété affichée/active des widgets/fonctionnalités de la page (#1335)
+- Informations attributaires : les items précédemment ouverts du panels s'ouvrent par défaut (ou l'item le plus haut de la liste sinon) (#1344)
+
+#### 🔥 [Obsolète]
+
+#### 🔥 [Suppression]
+
+#### 🐛 [Correction]
+
+- Ajout d'une page 404 en cas de route inconnue sur explorer-les-cartes (#1328)
+- Informations attributaires : correction de l'affichage du panel des infos attributaires en mode mobile (#1341)
+- Bandeau d'alerte : invalidation du cache sur les alertes (#1336)
+
+#### 🔒 [Sécurité]
+
+- Mise à jour des dépendances de sécurités (#1333)
+
+---
+
+## 🔖 version 1.0.21 - 28/09/2026
+
+### 🎉 Résumé
+
+Corrections sur la barre de recherche, mise à jour du footer et du calcul d'azimuth, et mise en place d'un nouveau service de remontées d'anomalies.
+
+### 💥 Breaking changes
+
+### 📖 Changelog
+
+#### ✨ [Ajout]
+
+#### 🔨 [Evolution]
+
+- Espace personnel : Mise en place du permalien court dans les favoris (#1216)
+- Footer : Mise à jour cartes.gouv.fr-vue-components (#1286)
+- Mesure d'azimuth : activation de l’azimuth géodésique (#1285)
+- Report d'anomalie : intégration service anomaily avec validation par geocaptcha (#1284)
+- Modale d’embarquement : mise à jour des textes et position «Ne plus afficher» (#1295)
+- Report d'anomalie : ajour d'une option pour désactiver la fonctionnalité (#1280)
+
+#### 🔥 [Obsolète]
+
+#### 🔥 [Suppression]
+
+#### 🐛 [Correction]
+
+- Recherche avancée : les parcelles contenues dans des sections contenant plus de 1000 parcelles sont trouvables en autocompletion (#1287)
+- Barre de recherche : la recherche de communes dont le nom contient 3 caractères renvoie bien un résultat (#1283)
+
+#### 🔒 [Sécurité]
+
+---
+
+## 🔖 version 1.0.20 - 16/09/2026
+
+### 🎉 Résumé
+
+Corrrections sur l'espace personnel, l'import et le chargement de données, et l'affichage des informations dans certains panels.
+Le menu contextuel affiché au clic droit est allégé, et l'information des couches est directement accessible via un clic gauche sur la carte.
+
+### 💥 Breaking changes
+
+### 📖 Changelog
+
+#### ✨ [Ajout]
+
+- Panoramax : ajout d'une fonctionnalité de partage de photo depuis la visionneuse panoramax (#1103)
+
+#### 🔨 [Evolution]
+
+- GFI : l'activation du getFeatureInfo se fait au clic gauche (#1232)
+- Menu Contextuel : le nombre d'entrées affichées dans le menu contextuel clic droit) est réduit (#1232)
+
+#### 🔥 [Obsolète]
+
+#### 🔥 [Suppression]
+
+#### 🐛 [Correction]
+
+- Territoires : modification emprise Wallis-et-Futuna pour centrer la vue correctement sur le territoire (46c8c76b6406f87df0438efbb065d3a3ccba9165, a23c74eac1ec729742e276f1b4c1762340ccf80a)
+- UI : LayerImport affiche la liste des couches WMS/WMTS/Tuiles vectorielles (#1218)
+- GPX : Correctif sur l'export du format GPX (#1206)
+- Espace personnel : Correctif sur l'enregistrement d'une carte avec un import (#1207)
+- Espace personnel : Deconnexion silencieuse si incoherence détéctée de la session (#1210)
+- GFI : améliorations sur l’ouverture au sein du panel (#1225)
+- Print : correction de l'affichage de l'echelle en fonction du format d'impression (#1234)
+- UX : le copier-coller est possible dans les inputs via le clic droit (ext-ol-gpf-584, fix #1208)
+- Coordonnées du curseur : l'edition des coordonnées en degrés sexagésimaux est de nouveau possible (ext-ol-gpf-583, fix #1219)
+- Menu Contextuel : le numéro de parcelle s'affiche correctement lorsqu'on clique sur Adresse & Coordonnées du lieu (#1251)
+
+#### 🔒 [Sécurité]
+
+---
+
 ## 🔖 version 1.0.19 - 17/07/2026
 
 ### 🎉 Résumé
