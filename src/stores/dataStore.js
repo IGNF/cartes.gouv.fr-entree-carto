@@ -285,6 +285,19 @@ export const useDataStore = defineStore('data', () => {
   }
 
   function getLayerParamsByID(id) {
+    const getCurrentOrFirst = (items) => {
+      if (!items || items.length === 0) {
+          return;
+      }
+
+      for (var i = 0; i < items.length; i++) {
+          if (items[i].current === true) {
+              return items[i];
+          }
+      }
+      return items[0];
+    }
+    
     var params = null;
     if (id) {
       params = {};
@@ -306,17 +319,12 @@ export const useDataStore = defineStore('data', () => {
         }
       }
 
-      const wmsTypeRegex = /\/v\//;
-      // WMS vector style always empty (not in getCap)
-      if (wmsTypeRegex.test(params.url)) {
-        params.styles = " ";
-      } else {
-        // WMS raster style is defined in getCap
-        params.styles = l.styles[0].name;
-      }
+      var defaultStyle = getCurrentOrFirst(l.styles);
+      params.styles = defaultStyle ? defaultStyle.name : "";
 
       params.version = l.serviceParams.version;
-      params.format = l.formats[0].name;
+      var defaultFormat = getCurrentOrFirst(l.formats);
+      params.format = defaultFormat ? defaultFormat.name : "";
       params.projection = l.defaultProjection;
 
       // get layer info and constraints
