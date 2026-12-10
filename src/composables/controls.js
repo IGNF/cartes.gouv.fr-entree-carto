@@ -611,13 +611,27 @@ export function useControlsOptions () {
         {
           title : "Cartes de référence",
           id : "base",
-          order : false,
-          featured : true,
-          producer: false,
           filter : {
             field : "base",
             value : "true"
-          }
+          },
+          items : [
+            {
+              title : "Tri par thématique",
+              featured : true,
+              producer: false,
+              default : true,
+              order : false,
+              section : true,
+              sectionsOpen : true,
+              sectionsCollapsible : false,
+              icon : true,
+              filter : {
+                field : "thematic",
+                value : "*"
+              }
+            }
+          ]
         },
         {
           title : "Toutes les cartes",
