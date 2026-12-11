@@ -4,7 +4,7 @@ import { useDataStore } from "@/stores/dataStore";
 import { useMapStore } from '@/stores/mapStore';
 import { useControlsOptions } from '@/composables/controls';
 
-import { Catalog } from 'geopf-extensions-openlayers';
+import { Catalog, CatalogPreview } from 'geopf-extensions-openlayers';
 
 const props = defineProps({
   mapId: {
@@ -26,6 +26,15 @@ const map = inject(props.mapId);
 
 const catalog = ref(new Catalog(useControlsOptions().catalog));
 
+// aperçu cartographique des couches au survol des lignes du catalogue
+// (le catalogue doit être instancié avant l'aperçu)
+const preview = ref(new CatalogPreview({
+  catalog : catalog.value,
+  onEvent : (e) => log.info("catalog:preview", e)
+  // basemap : "GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2", // fond de l'aperçu (par défaut)
+  // hoverBridge : false // à désactiver si le Catalogue émet nativement catalog:hover:*
+}));
+
 // FIXME non utilisé ?
 // abonnement sur l'ouverture du controle
 emitter.addEventListener("catalog:open:clicked", () => {
@@ -39,6 +48,7 @@ onMounted(() => {
   emit('ready');
   if (props.visibility) {
     map.addControl(catalog.value);
+    map.addControl(preview.value);
     log.info("CatalogManager mounted", catalog.value);
     var el = catalog.value.element.querySelector("button[id^=GPshowCatalogPicto-]");
     el.classList.remove('fr-btn--tertiary');
@@ -62,6 +72,7 @@ onMounted(() => {
 onBeforeUpdate(() => {
   log.info("CatalogManager updated", catalog.value);
   if (!props.visibility) {
+    map.removeControl(preview.value);
     map.removeControl(catalog.value);
   }
 })
@@ -69,6 +80,7 @@ onBeforeUpdate(() => {
 onUpdated(() => {
   if (props.visibility) {
     map.addControl(catalog.value);
+    map.addControl(preview.value);
   log.info("CatalogManager updated", catalog.value);
     /** abonnement au widget 
      * @fires catalog:loaded
