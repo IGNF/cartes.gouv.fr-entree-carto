@@ -30,9 +30,9 @@ const catalog = ref(new Catalog(useControlsOptions().catalog));
 // (le catalogue doit être instancié avant l'aperçu)
 const preview = ref(new CatalogPreview({
   catalog : catalog.value,
+  basemap : "GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2", // fond de l'aperçu (par défaut)
+  hoverBridge : true,
   onEvent : (e) => log.info("catalog:preview", e)
-  // basemap : "GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2", // fond de l'aperçu (par défaut)
-  // hoverBridge : false // à désactiver si le Catalogue émet nativement catalog:hover:*
 }));
 
 // FIXME non utilisé ?
