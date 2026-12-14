@@ -43,11 +43,30 @@ emitter.addEventListener("catalog:open:clicked", () => {
   }
 });
 
+/**
+ * Ajout des controles sur la carte (sans doublon)
+ */
+const addControls = () => {
+  var controls = map.getControls().getArray();
+  if (!controls.includes(catalog.value)) {
+    map.addControl(catalog.value);
+  }
+  if (!controls.includes(extentFilter.value)) {
+    map.addControl(extentFilter.value);
+  }
+}
+/**
+ * Suppression des controles de la carte
+ */
+const removeControls = () => {
+  map.removeControl(extentFilter.value);
+  map.removeControl(catalog.value);
+}
+
 onMounted(() => {
   emit('ready');
   if (props.visibility) {
-    map.addControl(catalog.value);
-    map.addControl(extentFilter.value);
+    addControls();
     log.info("CatalogManager mounted", catalog.value);
     var el = catalog.value.element.querySelector("button[id^=GPshowCatalogPicto-]");
     el.classList.remove('fr-btn--tertiary');
@@ -57,40 +76,20 @@ onMounted(() => {
     if (props.disabled) {
       el.setAttribute("disabled", "true");
     }
-    /** abonnement au widget 
-     * @fires catalog:loaded
-     * @fires catalog:layer:add
-     * @fires catalog:layer:remove
-     */
-    catalog.value.on('catalog:loaded', onCatalogLoaded);
-    catalog.value.on('catalog:layer:add', onCatalogLayerAdd);
-    catalog.value.on('catalog:layer:remove', onCatalogLayerRemove);
-    extentFilter.value.on('catalog:extentfilter:ready', onCatalogExtentFilterReady);
   }
 })
 
 onBeforeUpdate(() => {
   log.info("CatalogManager updated", catalog.value);
   if (!props.visibility) {
-    map.removeControl(extentFilter.value);
-    map.removeControl(catalog.value);
+    removeControls();
   }
 })
 
 onUpdated(() => {
   if (props.visibility) {
-    map.addControl(catalog.value);
-    map.addControl(extentFilter.value);
+    addControls();
     log.info("CatalogManager updated", catalog.value);
-    /** abonnement au widget 
-     * @fires catalog:loaded
-     * @fires catalog:layer:add
-     * @fires catalog:layer:remove
-     */
-    catalog.value.on('catalog:loaded', onCatalogLoaded);
-    catalog.value.on('catalog:layer:add', onCatalogLayerAdd);
-    catalog.value.on('catalog:layer:remove', onCatalogLayerRemove);
-    extentFilter.value.on('catalog:extentfilter:ready', onCatalogExtentFilterReady);
   }
 })
 /** 
@@ -119,6 +118,17 @@ const onCatalogLayerRemove = (e) => {
     mapStore.removeLayer(id);
   }
 }
+
+/** abonnement au widget (une seule fois, les instances vivent
+ * aussi longtemps que le composant)
+ * @fires catalog:loaded
+ * @fires catalog:layer:add
+ * @fires catalog:layer:remove
+ */
+catalog.value.on('catalog:loaded', onCatalogLoaded);
+catalog.value.on('catalog:layer:add', onCatalogLayerAdd);
+catalog.value.on('catalog:layer:remove', onCatalogLayerRemove);
+extentFilter.value.on('catalog:extentfilter:ready', onCatalogExtentFilterReady);
 
 watch(
   () => props.visibility,
