@@ -1,10 +1,11 @@
 <script setup lang="js">
+import { shallowRef } from 'vue';
 import { useLogger } from 'vue-logger-plugin';
 import { useDataStore } from "@/stores/dataStore";
 import { useMapStore } from '@/stores/mapStore';
 import { useControlsOptions } from '@/composables/controls';
 
-import { Catalog } from 'geopf-extensions-openlayers';
+import { Catalog, CatalogExtentFilter } from 'geopf-extensions-openlayers';
 
 const props = defineProps({
   mapId: {
@@ -24,7 +25,14 @@ const mapStore = useMapStore();
 const emitter = inject('emitter');
 const map = inject(props.mapId);
 
-const catalog = ref(new Catalog(useControlsOptions().catalog));
+const catalog = shallowRef(new Catalog(useControlsOptions().catalog));
+const extentFilter = shallowRef(new CatalogExtentFilter({
+  catalog: catalog.value,
+  active : false,
+  onEvent : function (event) {
+    log.info("CatalogExtentFilter event", event);
+  }
+}));
 
 // FIXME non utilisé ?
 // abonnement sur l'ouverture du controle
@@ -39,6 +47,7 @@ onMounted(() => {
   emit('ready');
   if (props.visibility) {
     map.addControl(catalog.value);
+    map.addControl(extentFilter.value);
     log.info("CatalogManager mounted", catalog.value);
     var el = catalog.value.element.querySelector("button[id^=GPshowCatalogPicto-]");
     el.classList.remove('fr-btn--tertiary');
@@ -56,12 +65,14 @@ onMounted(() => {
     catalog.value.on('catalog:loaded', onCatalogLoaded);
     catalog.value.on('catalog:layer:add', onCatalogLayerAdd);
     catalog.value.on('catalog:layer:remove', onCatalogLayerRemove);
+    extentFilter.value.on('catalog:extentfilter:ready', onCatalogExtentFilterReady);
   }
 })
 
 onBeforeUpdate(() => {
   log.info("CatalogManager updated", catalog.value);
   if (!props.visibility) {
+    map.removeControl(extentFilter.value);
     map.removeControl(catalog.value);
   }
 })
@@ -69,7 +80,8 @@ onBeforeUpdate(() => {
 onUpdated(() => {
   if (props.visibility) {
     map.addControl(catalog.value);
-  log.info("CatalogManager updated", catalog.value);
+    map.addControl(extentFilter.value);
+    log.info("CatalogManager updated", catalog.value);
     /** abonnement au widget 
      * @fires catalog:loaded
      * @fires catalog:layer:add
@@ -78,12 +90,16 @@ onUpdated(() => {
     catalog.value.on('catalog:loaded', onCatalogLoaded);
     catalog.value.on('catalog:layer:add', onCatalogLayerAdd);
     catalog.value.on('catalog:layer:remove', onCatalogLayerRemove);
+    extentFilter.value.on('catalog:extentfilter:ready', onCatalogExtentFilterReady);
   }
 })
 /** 
  * Gestionnaires d'evenement sur les abonnements
  * @param {Event} e 
  */
+const onCatalogExtentFilterReady = (e) => {
+  log.info("catalog:extentfilter:ready", e);
+}
 const onCatalogLoaded = (e) => {
   log.info("catalog:loaded", e);
   // TODO
