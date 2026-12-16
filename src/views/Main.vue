@@ -11,14 +11,15 @@ import NotificationClose from '@/icons/NotificationClose.vue'
 // components
 import Alerts from '@/components/modals/Alerts.vue'
 import Modals from '@/components/modals/Modals.vue'
-import CustomHeader from '@/components/header/CustomHeader.vue'
-import { CgfrFooter } from '@ignf/cartes.gouv.fr-vue-components';
+import { CgfrHeader, CgfrFooter } from '@ignf/cartes.gouv.fr-vue-components';
 
 // composables
 import { useMatchMedia } from '@/composables/matchMedia'
+import { useBaseUrl } from '@/composables/baseUrl'
 
 // library
-import { Notivue, Notification, lightTheme, darkTheme, type NotivueTheme} from 'notivue'
+import { Notivue, Notification, lightTheme, darkTheme, push, type NotivueTheme} from 'notivue'
+import { useAuth } from 'authentification-vue-oidc'
 
 // stores
 import { useScheme } from '@gouvminint/vue-dsfr';
@@ -38,12 +39,52 @@ const isEmbedRoute = computed(() => route.name === ROUTE_NAMES.EMBED)
 // paramètres de mediaQuery pour affichage HEADER et FOOTER
 const mobileScreen = useMatchMedia('LG')
 
+// HEADER
+const baseUrl = useBaseUrl()
+const iamDisable = import.meta.env.IAM_DISABLE !== '0'
+
+// session et profil fournis par la bibliothèque OIDC
+const { isAuthenticated, user: authUser, login, logout } = useAuth()
+
+// le header utilise le format de profil first_name / last_name / email
+const user = computed(() => ({
+  first_name: String(authUser.value?.claims.given_name || authUser.value?.name || ''),
+  last_name: String(authUser.value?.claims.family_name || ''),
+  email: authUser.value?.email || '',
+}))
+
+const onLogin = async () => {
+  try {
+    await login({ returnTo: route.fullPath })
+  } catch {
+    push.warning({ title: 'Connexion', message: 'Impossible de se connecter. Veuillez réessayer.' })
+  }
+}
+
+const onLogout = async () => {
+  try {
+    await logout()
+  } catch {
+    push.warning({ title: 'Déconnexion', message: 'Impossible de se déconnecter. Veuillez réessayer.' })
+  }
+}
+
+// id posé sur le 1er bouton de la navigation du header (cible du lien d'évitement)
+// la lib ne permet pas de fixer l'id des boutons de navigation
+const NAVIGATION_BUTTON_ID = 'header-navigation-button'
+const onHeaderMounted = () => {
+  const button = document.querySelector('.fr-header .fr-nav .fr-nav__btn')
+  if (button && !button.id) {
+    button.id = NAVIGATION_BUTTON_ID
+  }
+}
+
 // RGAA 12.7 : liens d'accès rapide
 // - mobile : menu et pied de page sont dans la modale du header, ouverte par le bouton #button-menu (vue-dsfr)
-// - desktop : #aide-button est le bouton du 1er menu du header (id issu du titre, cf. CustomNavigationMenu.vue)
+// - desktop : #header-navigation-button est le bouton du 1er menu du header (id posé par onHeaderMounted)
 const skipLinks = computed(() => [
   { id: mainMap, text: 'Contenu principal' },
-  { id: mobileScreen?.value ? 'button-menu' : 'aide-button', text: 'Navigation principale' },
+  { id: mobileScreen?.value ? 'button-menu' : NAVIGATION_BUTTON_ID, text: 'Navigation principale' },
   ...(domStore.searchInputId ? [{ id: domStore.searchInputId, text: 'Rechercher' }] : []),
   ...(mobileScreen?.value ? [] : [{ id: 'footer', text: 'Pied de page' }]),
 ])
@@ -103,10 +144,27 @@ onMounted(() => {
     :links="skipLinks"
   />
 
-  <CustomHeader
+  <CgfrHeader
     v-if="!isEmbedRoute && !domStore.isFullscreenPanoramax"
-    class="CustomHeader"
-  />
+    class="CgfrHeader"
+    badge-text="Explorer"
+    badge-icon="fr-icon-road-map-fill"
+    badge-color="purple-glycine"
+    :base-url="baseUrl"
+    :compact="domStore.isHeaderCompact"
+    :iam-disable="iamDisable"
+    :authenticated="isAuthenticated"
+    :user="user"
+    @login="onLogin"
+    @logout="onLogout"
+    @vue:mounted="onHeaderMounted"
+  >
+    <!-- mobile : le pied de page est affiché dans la modale du menu -->
+    <CgfrFooter
+      v-if="mobileScreen"
+      :base-url="baseUrl"
+    />
+  </CgfrHeader>
 
   <!-- Notifications
   -->
@@ -166,7 +224,7 @@ body.modal-open {
 .fr-skiplinks {
   grid-row: skiplinks;
 }
-.CustomHeader {
+.CgfrHeader {
   grid-row: header;
 }
 .Alerts {
