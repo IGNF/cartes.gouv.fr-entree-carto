@@ -11,6 +11,7 @@ export interface PluginMatomoOptions {
 
 export declare const MATOMO_CATEGORIES: Readonly<{
   LAYERS: '[Explorer]Couches';
+  TOOLS: '[Explorer]Outils';
 }>;
 
 export class PluginMatomo {
