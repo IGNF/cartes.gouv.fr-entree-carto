@@ -412,7 +412,7 @@ const onSaveVector = (e) => {
   .then((o) => {
     var document = service.find(o.uuid); // un peu redondant...
     if (document) {
-      var url = null;
+      var url;
       // nouvelle donnée à ajouter ou mise à jour au permalien
       if (o.action === "added") {
         url = toShare(document, { 

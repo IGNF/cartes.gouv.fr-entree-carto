@@ -111,7 +111,7 @@ const createPermalinkUrl = () => {
 // On peut aussi envisager de centrer la carte sur les coordonnées de la ville.
 
 onMounted(async () => {
-  var dataCity = null;
+  var dataCity;
   try {
     dataCity = await getCityInfo(insee, city);
     if (!dataCity) {

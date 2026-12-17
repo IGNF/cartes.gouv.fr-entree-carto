@@ -105,7 +105,7 @@ export function useUrlParams(url) {
         }
       }
     } catch (error) {
-      throw new Error(`Erreur de parsing du permalien : ${error.message} !`);
+      throw new Error(`Erreur de parsing du permalien : ${error.message} !`, { cause: error });
     }
   }
   return params;

@@ -102,7 +102,7 @@ onUpdated(() => {
 const onAddLayer = (e) => {
   log.debug("onAddLayer", e);
   var lyr = e.layer;
-  var id = null;
+  var id;
   // Données issues du catalogue
   if (lyr.name && lyr.service) {
     id = dataStore.getLayerIdByName(lyr.name, lyr.service);
@@ -274,7 +274,7 @@ const onZoomToExtentLayer = (e) => {
 const onChangeOpacityLayer = (e) => {
   log.debug("onChangeOpacityLayer", e);
   var lyr = e.layer;
-  var id = null;
+  var id;
   if (lyr.name && lyr.service) {
     id = dataStore.getLayerIdByName(lyr.name, lyr.service);
     if (id) {
@@ -300,7 +300,7 @@ const onChangeOpacityLayer = (e) => {
 const onChangeVisibilityLayer = (e) => {
   log.debug("onChangeVisibilityLayer", e);
   var lyr = e.layer;
-  var id = null;
+  var id;
   if (lyr.name && lyr.service) {
     id = dataStore.getLayerIdByName(lyr.name, lyr.service);
     if (id) {
@@ -361,7 +361,7 @@ const onChangePositionLayer = (e) => {
 const onChangeGrayScaleLayer = (e) => {
   log.debug("onChangeGrayScaleLayer", e);
   var lyr = e.layer;
-  var id = null;
+  var id;
   if (lyr.name && lyr.service) {
     id = dataStore.getLayerIdByName(lyr.name, lyr.service);
     if (id) {
