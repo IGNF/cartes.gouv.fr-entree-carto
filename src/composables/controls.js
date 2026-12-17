@@ -627,7 +627,7 @@ export function useControlsOptions () {
             {
               title : "Thème",
               default : true,
-              order : true,
+              order : false, // tri par importance (priority)
               section : true,
               icon : true,
               filter : {
@@ -637,7 +637,7 @@ export function useControlsOptions () {
             },
             {
               title : "Producteur",
-              order : true,
+              order : false, // tri par importance (priority)
               section : true,
               icon : false,
               filter : {

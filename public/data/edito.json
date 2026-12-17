@@ -1,130 +1,238 @@
 {
   "territories": [
     {
-        "id": "FXX",
-        "title": "France métropolitaine",
-        "description": "",
-        "zoom": null,
-        "bbox": [-9.86, 41.15, 10.38, 51.56],
-        "thumbnail": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/thumbnails/fxx.png",
-        "icon": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/fxx.svg"
+      "id": "FHX",
+      "title": "France hexagonale",
+      "description": "",
+      "zoom": null,
+      "bbox": [
+        -9.86,
+        41.15,
+        10.38,
+        51.56
+      ],
+      "icon": "img/territories/fhx.svg"
     },
     {
-        "id": "IDF",
-        "title": "Paris petite couronne",
-        "description": "",
-        "zoom": null,
-        "bbox": [2.18, 48.77, 2.52, 48.95],
-        "thumbnail": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/thumbnails/idf.png",
-        "icon": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/idf.svg"
+      "id": "COR",
+      "title": "Corse",
+      "description": "",
+      "zoom": null,
+      "bbox": [
+        8.2,
+        41.15,
+        9.8,
+        43.23
+      ],
+      "icon": "img/territories/cor.svg"
     },
     {
-        "id": "GLP",
-        "title": "Guadeloupe",
-        "description": "",
-        "zoom": null,
-        "bbox": [ -61.97, 15.72, -60.93, 16.66],
-        "thumbnail": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/thumbnails/glp.png",
-        "icon": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/glp.svg"
+      "id": "IDF",
+      "title": "Paris petite couronne",
+      "description": "",
+      "zoom": null,
+      "bbox": [
+        2.18,
+        48.77,
+        2.52,
+        48.95
+      ],
+      "icon": "img/territories/idf.svg"
     },
     {
-        "id": "MTQ",
-        "title": "Martinique",
-        "description": "",
-        "zoom": null,
-        "bbox": [-61.40, 14.25, -60.67, 15.04],
-        "thumbnail": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/thumbnails/mtq.png",
-        "icon": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/mtq.svg"
+      "id": "GLP",
+      "title": "Guadeloupe",
+      "description": "",
+      "zoom": null,
+      "bbox": [
+        -61.97,
+        15.72,
+        -60.93,
+        16.66
+      ],
+      "icon": "img/territories/glp.svg"
     },
     {
-        "id": "GUF",
-        "title": "Guyane",
-        "description": "",
-        "zoom": null,
-        "bbox": [-55.65, 1.49, -51.20, 6.21],
-        "thumbnail": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/thumbnails/guf.png",
-        "icon": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/guf.svg"
+      "id": "MTQ",
+      "title": "Martinique",
+      "description": "",
+      "zoom": null,
+      "bbox": [
+        -61.4,
+        14.25,
+        -60.67,
+        15.04
+      ],
+      "icon": "img/territories/mtq.svg"
     },
     {
-        "id": "REU",
-        "title": "La Réunion",
-        "description": "",
-        "zoom": null,
-        "bbox": [55.07, -21.46, 55.86, -20.79],
-        "thumbnail": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/thumbnails/reu.png",
-        "icon": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/reu.svg"
+      "id": "GUF",
+      "title": "Guyane",
+      "description": "",
+      "zoom": null,
+      "bbox": [
+        -55.65,
+        1.49,
+        -51.2,
+        6.21
+      ],
+      "icon": "img/territories/guf.svg"
     },
     {
-        "id": "SPM",
-        "title": "Saint-Pierre-et-Miquelon",
-        "description": "",
-        "zoom": null,
-        "bbox": [-56.48, 46.69, -56.07, 47.19],
-        "thumbnail": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/thumbnails/spm.png",
-        "icon": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/spm.svg"
+      "id": "REU",
+      "title": "La Réunion",
+      "description": "",
+      "zoom": null,
+      "bbox": [
+        55.07,
+        -21.46,
+        55.86,
+        -20.79
+      ],
+      "icon": "img/territories/reu.svg"
     },
     {
-        "id": "MYT",
-        "title": "Mayotte",
-        "description": "",
-        "zoom": null,
-        "bbox": [44.95, -13.049, 45.32, -12.57],
-        "thumbnail": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/thumbnails/myt.png",
-        "icon": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/myt.svg"
+      "id": "SPM",
+      "title": "Saint-Pierre-et-Miquelon",
+      "description": "",
+      "zoom": null,
+      "bbox": [
+        -56.48,
+        46.69,
+        -56.07,
+        47.19
+      ],
+      "icon": "img/territories/spm.svg"
     },
     {
-        "id": "BLM",
-        "title": "Saint-Barthélemy",
-        "description": "",
-        "zoom": null,
-        "bbox": [-62.95, 17.85, -62.75, 17.95],
-        "thumbnail": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/thumbnails/blm.png",
-        "icon": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/blm.svg"
+      "id": "MYT",
+      "title": "Mayotte",
+      "description": "",
+      "zoom": null,
+      "bbox": [
+        44.95,
+        -13.049,
+        45.32,
+        -12.57
+      ],
+      "icon": "img/territories/myt.svg"
     },
     {
-        "id": "MAF",
-        "title": "Saint-Martin",
-        "description": "",
-        "zoom": null,
-        "bbox": [-63.2, 18.0, -62.9, 18.2],
-        "thumbnail": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/thumbnails/maf.png",
-        "icon": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/maf.svg"
+      "id": "BLM",
+      "title": "Saint-Barthélemy",
+      "description": "",
+      "zoom": null,
+      "bbox": [
+        -62.95,
+        17.85,
+        -62.75,
+        17.95
+      ],
+      "icon": "img/territories/blm.svg"
     },
     {
-        "id": "WLF",
-        "title": "Wallis-et-Futuna",
-        "description": "",
-        "zoom": null,
-        "bbox": [180.3, -15.2, 185.3, -12.25],
-        "thumbnail": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/thumbnails/wlf.png",
-        "icon": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/wlf.svg"
+      "id": "MAF",
+      "title": "Saint-Martin",
+      "description": "",
+      "zoom": null,
+      "bbox": [
+        -63.2,
+        18,
+        -62.9,
+        18.2
+      ],
+      "icon": "img/territories/maf.svg"
     },
     {
-        "id": "PYF",
-        "title": "Polynésie française",
-        "description": "",
-        "zoom": null,
-        "bbox": [-154.83, -27.60, -134.32, -7.25],
-        "thumbnail": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/thumbnails/pyf.png",
-        "icon": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/pyf.svg"
+      "id": "WLF",
+      "title": "Wallis-et-Futuna",
+      "description": "",
+      "zoom": null,
+      "bbox": [
+        -178.32,
+        -15.2,
+        -175.97,
+        -12.25
+      ],
+      "icon": "img/territories/wlf.svg"
     },
     {
-        "id": "NCL",
-        "title": "Nouvelle-Calédonie",
-        "description": "",
-        "zoom": null,
-        "bbox": [163.02,-23.08, 167.86,-19.50],
-        "thumbnail": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/thumbnails/ncl.png",
-        "icon": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/ncl.svg"
+      "id": "PYF",
+      "title": "Polynésie française",
+      "description": "",
+      "zoom": null,
+      "bbox": [
+        -154.83,
+        -27.6,
+        -134.32,
+        -7.25
+      ],
+      "icon": "img/territories/pyf.svg"
     },
     {
-        "id": "ATF",
-        "title": "Terres australes et antarctiques françaises",
-        "description": "",
-        "zoom": null,
-        "bbox": [50.00, -60.00, 90.00, -45.00],
-        "thumbnail": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/thumbnails/atf.png",
-        "icon": "https://data.geopf.fr/annexes/cartes.gouv.fr-config/public/resources/territories/atf.svg"
+      "id": "NCL",
+      "title": "Nouvelle-Calédonie",
+      "description": "",
+      "zoom": null,
+      "bbox": [
+        163.02,
+        -23.08,
+        167.86,
+        -19.5
+      ],
+      "icon": "img/territories/ncl.svg"
+    },
+    {
+      "id": "EPA",
+      "title": "TAAF Îles Éparses",
+      "description": "",
+      "zoom": null,
+      "bbox": [
+        39.75,
+        -22.33,
+        54.52,
+        -11.55
+      ],
+      "icon": "img/territories/epa.svg"
+    },
+    {
+      "id": "AUS",
+      "title": "TAAF Îles Australes",
+      "description": "",
+      "zoom": null,
+      "bbox": [
+        49,
+        -45,
+        80.5,
+        -36.5
+      ],
+      "icon": "img/territories/aus.svg"
+    },
+    {
+      "id": "ADE",
+      "title": "TAAF Terre Adélie",
+      "description": "",
+      "zoom": null,
+      "bbox": [
+        136,
+        -70,
+        142,
+        -66
+      ],
+      "icon": "img/territories/ade.svg"
+    },
+    {
+      "id": "CLP",
+      "title": "Clipperton",
+      "description": "",
+      "zoom": null,
+      "bbox": [
+        -109.25,
+        10.27,
+        -109.2,
+        10.33
+      ],
+      "icon": "img/territories/clp.svg"
     }
   ],
   "contacts": {
@@ -192,7 +300,7 @@
     "ELEVATION.CONTOUR.LINE",
     "DEBROUSSAILLEMENT",
     "FORETS.PUBLIQUES",
-    "INRA.CARTE.SOLS",
+    "INRAE_CARTE-SOLS",
     "TRACES.RANDO.HIVERNALE",
     "HYDROGRAPHY.HYDROGRAPHY",
     "LANDCOVER.FORESTINVENTORY.V2",
@@ -206,111 +314,131 @@
     "PCRS.LAMB93"
   ],
   "topics": {
-    "thematic" : [
-        {
-            "id" : "biota",
-            "name" : "Biologie, faune et flore",
-            "icon" : "fr-icon-plant-fill"
-        },
-        { 
-            "id" : "boundaries",
-            "name" : "Limites politiques et administratives",
-            "icon" : "fr-icon-france-line"
-        },
-        { 
-            "id" : "climatologyMeteorologyAtmosphere",
-            "name" : "Climatologie, météorologie, atmosphère",
-            "icon" : "fr-icon-heavy-showers-fill"
-        },
-        { 
-            "id" : "economy",
-            "name" : "Économie",
-            "icon" : "fr-icon-bar-chart-box-fill"
-        },
-        { 
-            "id" : "elevation",
-            "name" : "Altimétrie",
-            "icon" : "fr-icon-line-chart-fill"
-        },
-        { 
-            "id" : "environment",
-            "name" : "Environnement",
-            "icon" : "fr-icon-leaf-fill"
-        },
-        { 
-            "id" : "farming",
-            "name" : "Agriculture",
-            "icon" : "fr-icon-seedling-fill"
-        },
-        { 
-            "id" : "geoscientificInformation",
-            "name" : "Sciences de la terre, géosciences",
-            "icon" : "fr-icon-earth-fill"
-        },
-        { 
-            "id" : "health",
-            "name" : "Santé",
-            "icon" : "fr-icon-first-aid-kit-fill"
-        },
-        { 
-            "id" : "imageryBaseMapsEarthCover",
-            "name" : "Carte de référence de la couverture terrestre",
-            "icon" : "fr-icon-global-fill"
-        },
-        {
-            "id" : "intelligenceMilitary", 
-            "name" : "Infrastructures militaires",
-            "icon" : "fr-icon-medal-fill"
-        },
-        { 
-            "id" : "inlandWaters",
-            "name" : "Eaux intérieures, Hydrographie",
-            "icon" : "fr-icon-drop-fill"
-        },
-        { 
-            "id" : "location",
-            "name" : "Localisation",
-            "icon" : "fr-icon-road-map-fill"
-        },
-        { 
-            "id" : "oceans",
-            "name" : "Océans",
-            "icon" : "fr-icon-submersion-fill"
-        },
-        { 
-            "id" : "planningCadastre",
-            "name" : "Cadastre, aménagement",
-            "icon" : "fr-icon-layout-grid-fill"
-        },
-        { 
-            "id" : "society",
-            "name" : "Société",
-            "icon" : "fr-icon-team-fill"
-        },
-        { 
-            "id" : "structure",
-            "name" : "Constructions et ouvrages",
-            "icon" : "fr-icon-community-fill"
-        },
-        { 
-            "id" : "transportation",
-            "name" : "Infrastructures de transport",
-            "icon" : "fr-icon-bus-fill"
-        },
-        {
-            "id" : "utilitiesCommunication",
-            "name" : "Télécommunication, approvisionnement et énergie",
-            "icon" : "fr-icon-lightbulb-fill"
-        }
+    "thematic": [
+      {
+        "id": "biota",
+        "name": "Biologie, faune et flore",
+        "icon": "fr-icon-plant-fill"
+      },
+      {
+        "id": "boundaries",
+        "name": "Limites politiques et administratives",
+        "icon": "fr-icon-france-line"
+      },
+      {
+        "id": "climatologyMeteorologyAtmosphere",
+        "name": "Climatologie, météorologie, atmosphère",
+        "icon": "fr-icon-heavy-showers-fill"
+      },
+      {
+        "id": "economy",
+        "name": "Économie",
+        "icon": "fr-icon-bar-chart-box-fill"
+      },
+      {
+        "id": "elevation",
+        "name": "Altimétrie",
+        "icon": "fr-icon-line-chart-fill"
+      },
+      {
+        "id": "environment",
+        "name": "Environnement",
+        "icon": "fr-icon-leaf-fill"
+      },
+      {
+        "id": "farming",
+        "name": "Agriculture",
+        "icon": "fr-icon-seedling-fill"
+      },
+      {
+        "id": "geoscientificInformation",
+        "name": "Sciences de la terre, géosciences",
+        "icon": "fr-icon-earth-fill"
+      },
+      {
+        "id": "health",
+        "name": "Santé",
+        "icon": "fr-icon-first-aid-kit-fill"
+      },
+      {
+        "id": "imageryBaseMapsEarthCover",
+        "name": "Carte de référence de la couverture terrestre",
+        "icon": "fr-icon-global-fill"
+      },
+      {
+        "id": "intelligenceMilitary",
+        "name": "Infrastructures militaires",
+        "icon": "fr-icon-medal-fill"
+      },
+      {
+        "id": "inlandWaters",
+        "name": "Eaux intérieures, Hydrographie",
+        "icon": "fr-icon-drop-fill"
+      },
+      {
+        "id": "location",
+        "name": "Localisation",
+        "icon": "fr-icon-road-map-fill"
+      },
+      {
+        "id": "oceans",
+        "name": "Océans",
+        "icon": "fr-icon-submersion-fill"
+      },
+      {
+        "id": "planningCadastre",
+        "name": "Cadastre, aménagement",
+        "icon": "fr-icon-layout-grid-fill"
+      },
+      {
+        "id": "society",
+        "name": "Société",
+        "icon": "fr-icon-team-fill"
+      },
+      {
+        "id": "structure",
+        "name": "Constructions et ouvrages",
+        "icon": "fr-icon-community-fill"
+      },
+      {
+        "id": "transportation",
+        "name": "Infrastructures de transport",
+        "icon": "fr-icon-bus-fill"
+      },
+      {
+        "id": "utilitiesCommunication",
+        "name": "Télécommunication, approvisionnement et énergie",
+        "icon": "fr-icon-lightbulb-fill"
+      }
     ],
-    "service" : [
-        { "id" : "wmts", "name" : "WMTS", "icon" : "fr-icon-earth-line" },
-        { "id" : "wfs", "name" : "WFS", "icon" : "fr-icon-earth-fill" },
-        { "id" : "wms", "name" : "WMS", "icon" : "fr-icon-earth-line" },
-        { "id" : "tms", "name" : "TMS", "icon" : "fr-icon-earth-fill" }
+    "service": [
+      {
+        "id": "wmts",
+        "name": "WMTS",
+        "icon": "fr-icon-earth-line"
+      },
+      {
+        "id": "wfs",
+        "name": "WFS",
+        "icon": "fr-icon-earth-fill"
+      },
+      {
+        "id": "wms",
+        "name": "WMS",
+        "icon": "fr-icon-earth-line"
+      },
+      {
+        "id": "tms",
+        "name": "TMS",
+        "icon": "fr-icon-earth-fill"
+      }
     ],
-    "producer" : [
-        { "id" : "ign", "name" : "IGN", "icon" : "fr-icon-government-fill" }
+    "producer": [
+      {
+        "id": "ign",
+        "name": "IGN",
+        "icon": "fr-icon-government-fill"
+      }
     ]
   },
   "layers": {
@@ -318,302 +446,304 @@
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Plan IGN"
     },
     "ORTHOIMAGERY.ORTHOPHOTOS$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Photographies aériennes"
     },
     "GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN25TOUR$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
-      "title": "Carte topo 25 (SCAN)"
+      },
+      "title": "Carte TOPO 25 (SCAN 25®)"
     },
     "GEOGRAPHICALGRIDSYSTEMS.MAPS$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Cartes IGN"
     },
     "CADASTRALPARCELS.PARCELLAIRE_EXPRESS$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Parcelles cadastrales"
     },
     "CADASTRALPARCELS.PARCELS$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Parcelles cadastrales 2013-2018"
     },
     "CADASTRALPARCELS.HISTO.2008-2013.PARCELS$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Parcelles cadastrales 2008-2013"
     },
     "ORTHOIMAGERY.ORTHOPHOTOS.1965-1980$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Photographies aériennes 1965-1980"
     },
     "ORTHOIMAGERY.ORTHOPHOTOS.1950-1965$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Photographies aériennes 1950-1965"
     },
     "GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN50.1950$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
-      "title": "Carte 1950 (SCAN)"
+      },
+      "title": "Carte 1950 (SCAN 50®)"
     },
     "BNF-IGNF_GEOGRAPHICALGRIDSYSTEMS.CASSINI$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Carte de Cassini"
     },
     "GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Carte de l'État-major 1820-1866"
     },
     "TRANSPORTS.DRONES.RESTRICTIONS$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Restrictions UAS catégorie Ouverte et Aéromodélisme"
     },
     "GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN-OACI$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Carte OACI-VFR 2026"
     },
     "dgac_peb_plan_wmsv$GEOPORTAIL:OGC:WMS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Plan d'exposition au bruit (PEB)"
     },
     "TRANSPORTNETWORKS.ROADS$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Routes"
     },
     "SECUROUTE.TE.1TE$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Transport exceptionnel - réseaux routiers 1TE"
     },
     "SECUROUTE.TE.ALL$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Transport exceptionnel - franchissements"
     },
     "GEOGRAPHICALGRIDSYSTEMS.SLOPES.MOUNTAIN$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Carte des pentes"
     },
     "IGNF_LIDAR-HD_MNT_ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
-      "title": "Relief du terrain HD (MNT LIDAR HD)"
+      },
+      "title": "Relief du terrain HD (MNT LiDAR HD)"
     },
     "IGNF_LIDAR-HD_MNS_ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
-      "title": "Relief du sursol HD (MNS LIDAR HD)"
+      },
+      "title": "Relief du sursol HD (MNS LiDAR HD)"
     },
     "ELEVATION.SLOPES$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Relief du terrain (MNT BD ALTI®)"
     },
     "GEOGRAPHICALGRIDSYSTEMS.COASTALMAPS$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Carte littorale"
     },
     "ELEVATION.CONTOUR.LINE$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Courbes de niveau"
     },
     "DEBROUSSAILLEMENT$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Obligations Légales de Débroussaillement (OLD)"
     },
     "FORETS.PUBLIQUES$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Forêts publiques"
     },
-    "INRA.CARTE.SOLS$GEOPORTAIL:OGC:WMTS": {
+    "INRAE_CARTE-SOLS$GEOPORTAIL:OGC:WMS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
-      "title": "Carte des sols"
+      },
+      "title": "Les sols dominants de France métropolitaine - Carte harmonisée"
     },
     "TRACES.RANDO.HIVERNALE$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Traces de randonnée hivernale"
     },
     "HYDROGRAPHY.HYDROGRAPHY$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Réseau hydrographique"
     },
     "LANDCOVER.FORESTINVENTORY.V2$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
-      "title": "Carte forestière (BD FORÊT V2)"
+      },
+      "title": "Carte forestière (BD Forêt® V2)"
     },
     "LANDUSE.AGRICULTURE.LATEST$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
-      "title": "Registre Parcellaire Graphique (RPG) 2024"
+      },
+      "title": "Registre Parcellaire Graphique (RPG) dernière édition"
     },
     "HYDROGRAPHY.BCAE.2026$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Cours d'eau BCAE 2026"
     },
     "hedge.hedge$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Haies linéaires"
     },
     "LIMITES_ADMINISTRATIVES_EXPRESS.LATEST$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Limites administratives"
     },
     "GEOGRAPHICALGRIDSYSTEMS.MAPS.BDUNI.J1$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Plan IGN J+1"
     },
     "PLAN.IGN$GEOPORTAIL:GPP:TMS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Plan IGN personnalisable"
     },
     "BDTOPO$GEOPORTAIL:GPP:TMS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "BD TOPO® personnalisable"
     },
     "GEOGRAPHICALNAMES.NAMES$GEOPORTAIL:OGC:WMTS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "Dénominations géographiques"
     },
     "PCRS.LAMB93$GEOPORTAIL:OGC:WMS": {
       "base": true,
       "globalConstraint": {
         "noConstraint": true
-       },
+      },
       "title": "PCRS"
     },
-    "ADMIN_EXPRESS$GEOPORTAIL:GPP:TMS" : {
+    "ADMIN_EXPRESS$GEOPORTAIL:GPP:TMS": {
       "title": "Limites administratives des collectivités territoriales (ADMIN EXPRESS)"
     },
-    "ISOHYPSE$GEOPORTAIL:GPP:TMS" : {
+    "ISOHYPSE$GEOPORTAIL:GPP:TMS": {
       "title": "Courbes de niveau (ISOHYPSE)"
     },
-    "OCSGE_2016$GEOPORTAIL:GPP:TMS" : {
+    "OCSGE_2016$GEOPORTAIL:GPP:TMS": {
       "title": "Occupation du sol 2016 (OCSGE)"
     },
-    "OCSGE_2019$GEOPORTAIL:GPP:TMS" : {
+    "OCSGE_2019$GEOPORTAIL:GPP:TMS": {
       "title": "Occupation du sol 2019 (OCSGE)"
     },
-    "PCI$GEOPORTAIL:GPP:TMS" : {
+    "PCI$GEOPORTAIL:GPP:TMS": {
       "title": "Parcellaire Express (PCI)"
     },
-    "PLAN.OSM$GEOPORTAIL:GPP:TMS" : {
+    "PLAN.OSM$GEOPORTAIL:GPP:TMS": {
       "title": "Plan avec OpenStreetMap (PLAN OSM)"
-    }, 
+    },
     "DGF_2026-voirie-retenue-communes$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "DGF_2026-voirie-retenue-departements$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "DGF_2025-voirie-retenue-communes$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
@@ -628,17 +758,20 @@
     "ELEVATION.ELEVATIONGRIDCOVERAGE.THRESHOLD$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "IGNF_ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "PROTECTEDAREAS.PRSF$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "SECUROUTE.TE.2TE48$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
@@ -678,37 +811,44 @@
     "HYDROGRAPHY.BCAE.2020$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "HYDROGRAPHY.BCAE.2021$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "HYDROGRAPHY.BCAE.2022$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "HYDROGRAPHY.BCAE.2023$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "HYDROGRAPHY.BCAE.2024$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "HYDROGRAPHY.BCAE.2025$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "HYDROGRAPHY.BCAE.LATEST$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "ADMINEXPRESS-COG.2017$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
@@ -763,7 +903,8 @@
     "ADMINEXPRESS-COG.LATEST$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "ADMINEXPRESS-COG-CARTO.LATEST$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
@@ -808,97 +949,116 @@
     "LANDCOVER.FORESTINVENTORY.V1$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LANDUSE.AGRICULTURE2007$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LANDUSE.AGRICULTURE2008$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LANDUSE.AGRICULTURE2009$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LANDUSE.AGRICULTURE2010$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LANDUSE.AGRICULTURE2011$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LANDUSE.AGRICULTURE2012$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LANDUSE.AGRICULTURE2013$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LANDUSE.AGRICULTURE2014$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LANDUSE.AGRICULTURE2015$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LANDUSE.AGRICULTURE2016$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LANDUSE.AGRICULTURE2017$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LANDUSE.AGRICULTURE2018$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LANDUSE.AGRICULTURE2019$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LANDUSE.AGRICULTURE2020$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LANDUSE.AGRICULTURE2021$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LANDUSE.AGRICULTURE2022$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LANDUSE.AGRICULTURE2023$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LANDUSE.AGRICULTURE2024$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "LOCALISATION.MATS.EOLIEN$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
@@ -908,37 +1068,44 @@
     "OCSGE.ARTIF.2016-2017$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "OCSGE.ARTIF.2017-2020$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "OCSGE.ARTIF.2021-2023$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "OCSGE.CONSTRUCTION.2016-2017$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "OCSGE.CONSTRUCTION.2017-2020$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "OCSGE.CONSTRUCTION.2021-2023$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "OCSGE.CONSTRUCTION.2024-2026$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "OCSGE.CONSTRUCTIONS$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
@@ -953,22 +1120,26 @@
     "OCSGE.COUVERTURE.2016-2017$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "OCSGE.COUVERTURE.2017-2020$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "OCSGE.COUVERTURE.2021-2023$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "OCSGE.COUVERTURE.2024-2026$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "OCSGE.USAGE$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
@@ -978,37 +1149,467 @@
     "OCSGE.USAGE.2016-2017$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "OCSGE.USAGE.2017-2020$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "OCSGE.USAGE.2021-2023$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "OCSGE.USAGE.2024-2026$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "PRAIRIES.SENSIBLES.BCAE$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "TOURBIERES_ZONES-HUMIDES.BCAE$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
     },
     "GEOGRAPHICALGRIDSYSTEMS.SLOPES.PAC$GEOPORTAIL:OGC:WMTS": {
       "globalConstraint": {
         "noConstraint": true
-      }
+      },
+      "priority": 2
+    },
+    "EL.GridCoverage$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "IGNF_LIDAR-HD_MNH_ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ELEVATION.LEVEL0$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Carhab_habitat$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Carhab_Reunion_PYRAMIDE$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INRAE_GRAIN-BOCAGER$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "TRANSPORTNETWORKS.RUNWAYS$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "BUILDINGS.BUILDINGS$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "IGNF_BD-HAIE-V1_2020$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "IGNF_COSIA_2017-2020$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "IGNF_COSIA_2021-2023$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "IGNF_COSIA_2024-2026$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "IGNF_FORETS-ANCIENNES$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "IGNF_HYDROGRAPHY.HYDROGRAPHY$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "OCSGE-ARTIFICIALISATION-EXEMPTIONS_2016-2017$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "OCSGE-ARTIFICIALISATION-EXEMPTIONS_2017-2020$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "OCSGE-ARTIFICIALISATION-EXEMPTIONS_2021-2023$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "OCSGE.ARTIF.2024-2026$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2000$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2001$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2002$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2003$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2004$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2005$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2006$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2007$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2008$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2009$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2010$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2011$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2012$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2013$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2014$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2015$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2016$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2017$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2018$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2019$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2020$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2021$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2022$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2023$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS2024$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "IGNF_PLAN-IGN-HD$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHO-SAT.PLEIADES.2012$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHO-SAT.PLEIADES.2013$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHO-SAT.PLEIADES.2014$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHO-SAT.PLEIADES.2015$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHO-SAT.PLEIADES.2016$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHO-SAT.PLEIADES.2017$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHO-SAT.PLEIADES.2018$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHO-SAT.PLEIADES.2019$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHO-SAT.PLEIADES.2020$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHO-SAT.PLEIADES.2021$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHO-SAT.PLEIADES.2022$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHO-SAT.PLEIADES.2023$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHO-SAT.PLEIADES.2024$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHO-SAT.PLEIADES.2025$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "UTILITYANDGOVERNMENTALSERVICES.ALL$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "IGNF_CARTES_SCAN-REGIONAL$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "IGNF_CARTES_SCAN-1000$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "TRANSPORTNETWORKS.RAILWAYS$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "FMA_ZONES-HUMIDES-EFFECTIVES$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "OFB_ZONES-HUMIDES-PROBABLES$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "ORTHOIMAGERY.ORTHOPHOS.RESTRICTEDAREAS$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INPE$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "IMPACTS-CLIMAT-Filieres-Agricoles-Principales-Commune$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "IGNF_NATURE-EN-VILLE_2021-2023$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Patrinat_APHN_France$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "Patrinat_APB_France$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "Patrinat_APG_France$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "Patrinat_PNR$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Patrinat_RB$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Patrinat_RNR$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Patrinat_CDL$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Patrinat_CEN$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Patrinat_INPG$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Patrinat_PN$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Patrinat_PNM$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Patrinat_PPRNN$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Patrinat_RAMSAR$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Patrinat_RNN$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Patrinat_SIC$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Patrinat_ZNIEFF1$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Patrinat_ZNIEFF1_MER$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Patrinat_ZNIEFF2$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Patrinat_ZNIEFF2_MER$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Patrinat_ZPR$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "Patrinat_ZPS$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "POTENTIEL.EOLIEN.REGLEMENTAIRE$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "REPARTITION.POTENTIEL.METHANISATION.2050$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "POTENTIEL.HYDRO$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "POTENTIEL.SOLAIRE.SOL$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "GAZ.RESEAU.DISTRIBUTION$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "GAZ.RESEAU.TRANSPORT$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "dgac_peb_arrete_wmsv$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "dgac_pgs_plan_wmsv$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "dgac_pgs_arrete_wmsv$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "dgac_psa_plan_wmsv$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "dgac_psa_arrete_wmsv$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "TRANSPORTNETWORK.COMMONTRANSPORTELEMENTS.MARKERPOST$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "GEOGRAPHICALGRIDSYSTEM.DFCI$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "BAN.DATA.GOUV$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "TN.RoadTransportNetwork.RoadLink$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "BRGM_SCAN_F_GEOL1M$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.PART.LOGEMENTS.COLLECTIFS.SECRET$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.PART.LOGEMENTS.APRES.1990.SECRET$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.PART.LOGEMENTS.AVANT.1945.SECRET$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.PART.LOGEMENTS.CONSTRUITS.1945.1970.SECRET$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.PART.LOGEMENTS.CONSTRUITS.1970.1990.SECRET$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.PART.LOGEMENTS.SOCIAUX.SECRET$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.ENFANTS.0.17.ANS.SECRET$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.PART.INDIVIDUS.25.39.ANS.SECRET$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.PART.INDIVIDUS.40.54.ANS.SECRET$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.PART.INDIVIDUS.55.64.ANS.SECRET$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.PART.PLUS.65.ANS.SECRET$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.PART.FAMILLES.MONOPARENTALES.SECRET$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.PART.MENAGES.1.PERSONNE.SECRET$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.PART.MENAGES.5.PERSONNES.OUPLUS.SECRET$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.PART.MENAGES.MAISON.SECRET$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.PART.MENAGES.PAUVRES.SECRET$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.PART.MENAGES.PROPRIETAIRES.SECRET$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.POPULATION$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "INSEE.FILOSOFI.LOGEMENTS.SURFACE.MOYENNE.SECRET$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "UTILITYANDGOVERNMENTALSERVICES.MININT.POI.ACCUEIL_POLICE-GENDARMERIE$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "UTILITYANDGOVERNMENTALSERVICES.IGN.POI.ACCES_POSTES$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "IGNF_POI-ADMINISTRATION-LOCALE$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "IGNF_POI-ASSOCIATIONS-CULTURE-JEUNESSE$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "IGNF_POI-DROIT-JUSTICE$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "IGNF_POI-ENSEIGNEMENT-RECHERCHE$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "IGNF_POI-ENVIRONNEMENT-LOGEMENT-TRANSPORTS$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "IGNF_POI-SECURITE-DEFENSE$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "IGNF_POI-TRAVAIL-EMPLOI-FORMATION$GEOPORTAIL:OGC:WMTS": {
+      "priority": 2
+    },
+    "UTILITYANDGOVERNMENTALSERVICES.IGN.POI.GARES$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "UTILITYANDGOVERNMENTALSERVICES.IGN.POI.ENSEIGNEMENTSECONDAIRE$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "UTILITYANDGOVERNMENTALSERVICES.IGN.POI.ENSEIGNEMENTSUPERIEUR$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "UTILITYANDGOVERNMENTALSERVICES.IGN.POI.RETIREMENTHOME$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "UTILITYANDGOVERNMENTALSERVICES.IGN.POI.SANTE$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "UTILITYANDGOVERNMENTALSERVICES.IGN.POI.SPA$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "POI.MUSEUM$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
+    },
+    "POI.TOURISM_INFORMATION$GEOPORTAIL:OGC:WMS": {
+      "priority": 2
     }
   }
 }
