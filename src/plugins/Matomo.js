@@ -208,7 +208,7 @@ export function createMatomo(options) {
  *
  * @example
  * const matomo = useMatomo();
- * matomo?.trackEvent(MATOMO_CATEGORIES.LAYERS, 'ajout-catalogue', 'PLAN.IGN$GEOPORTAIL:OGC:WMTS');
+ * matomo?.trackEvent(MATOMO_CATEGORIES.LAYERS, 'ajout-catalogue', 'PLAN.IGN$WMTS');
  */
 export function useMatomo() {
   const matomo = inject(matomoSymbol, undefined);

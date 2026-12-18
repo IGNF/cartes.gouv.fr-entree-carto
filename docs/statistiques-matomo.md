@@ -35,7 +35,11 @@ Avec `VITE_MATOMO_DEBUG="true"`, hors production uniquement, chaque événement 
 | --- | --- | --- | --- |
 | `[Explorer]Couches` | `ajout-catalogue` | `name$service` | case cochée dans le catalogue ([CatalogManager.vue](../src/components/carte/control/CatalogManager.vue)) |
 
-Exemple de nom : `ORTHOIMAGERY.ORTHOPHOTOS$GEOPORTAIL:OGC:WMTS`.
+Le nom est `<nom de la couche>$<type de service>`. Le type de service est celui transmis par le catalogue : la partie qui suit le dernier `:` de l'identifiant de la couche (`WMTS`, `WMS`, `TMS`…).
+
+Exemple de nom : `ORTHOIMAGERY.ORTHOPHOTOS$WMTS`.
+
+Ce n'est pas l'identifiant interne de la couche dans l'application (`ORTHOIMAGERY.ORTHOPHOTOS$GEOPORTAIL:OGC:WMTS`) : il faut en tenir compte pour rapprocher les statistiques de la configuration des couches.
 
 ### Pourquoi le préfixe `[Explorer]` ?
 
