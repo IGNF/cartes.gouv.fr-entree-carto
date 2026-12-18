@@ -14,7 +14,7 @@ La collecte n'a lieu que si **toutes** les conditions suivantes sont réunies :
 | Condition | Source |
 | --- | --- |
 | `VITE_MATOMO_ENABLED` n'est pas à `"false"` | fichiers `env/.env.*` |
-| l'environnement est `production` | `VITE_GPF_CONTEXT="production"` |
+| l'environnement est `production` | `VITE_GPF_CONTEXT="production"` (ou `VITE_MATOMO_FORCE="true"`) |
 | l'utilisateur n'a pas refusé le suivi | cookie `mtm_consent_removed`, posé par la page `/cookies` du portail |
 
 Si une condition n'est pas remplie, aucun script Matomo n'est chargé et aucune requête n'est émise.
@@ -24,6 +24,10 @@ Pour couper la collecte en production, passer `VITE_MATOMO_ENABLED="false"` dans
 ### Mode debug
 
 Avec `VITE_MATOMO_DEBUG="true"`, hors production uniquement, chaque événement est écrit dans la console (`console.debug('[matomo] trackEvent', …)`) **sans être envoyé**. Ce mode est activé dans `env/.env.development-local`.
+
+### Tester avec un Matomo local
+
+`VITE_MATOMO_FORCE="true"` active la collecte hors production, sans toucher à `VITE_GPF_CONTEXT` (qui piloterait aussi Eulerian). Une stack Matomo prête à l'emploi est fournie dans [.docker-dev/matomo](../.docker-dev/matomo) : voir le [README de .docker-dev](../.docker-dev/README.md#matomo-local).
 
 ## Événement collecté
 

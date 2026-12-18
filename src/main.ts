@@ -134,7 +134,10 @@ const eulerian = createEulerian({
 })
 
 const matomo = createMatomo({
-  environment: import.meta.env.VITE_GPF_CONTEXT === 'production' ? 'production' : 'development',
+  // VITE_MATOMO_FORCE="true" : collecte hors production (ex. instance Matomo locale, cf. .docker-dev/matomo)
+  environment: (import.meta.env.VITE_GPF_CONTEXT === 'production' || import.meta.env.VITE_MATOMO_FORCE === 'true')
+    ? 'production'
+    : 'development',
   host: import.meta.env.VITE_MATOMO_URL || 'https://matomo.ign.fr',
   siteId: import.meta.env.VITE_MATOMO_SITE_ID || '11',
   // collecte active par défaut (en production), sauf si VITE_MATOMO_ENABLED="false"

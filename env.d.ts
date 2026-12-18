@@ -17,6 +17,7 @@ interface ImportMetaEnv {
   readonly VITE_MATOMO_SITE_ID?: string;
   readonly VITE_MATOMO_ENABLED?: 'true' | 'false';
   readonly VITE_MATOMO_DEBUG?: 'true' | 'false';
+  readonly VITE_MATOMO_FORCE?: 'true' | 'false';
 }
 
 declare module 'virtual:pwa-register/vue' {
