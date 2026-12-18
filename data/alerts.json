@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "edef2f50-4b68-4d3b-bf90-7c247b97b04f",
+    "title": "L'accès à vos documents et vos espaces de travail sont indisponibles ",
+    "description": "La consultation de cartes et l’utilisation des outils de recherche et d’exploration restent possibles mais vous ne pouvez pas accéder à vos favoris, vos cartes personnalisées ou vos données enregistrées, ni aux services nécessitant d’être connecté.",
+    "link": {
+      "url": "/niveau-de-service",
+      "label": "En savoir plus"
+    },
+    "severity": "warning",
+    "details": "",
+    "date": "2026-12-18T16:00:00.100Z",
+    "visibility": {
+      "homepage": false,
+      "contact": false,
+      "map": true,
+      "serviceLevel": false
+    }
+  }
+]
