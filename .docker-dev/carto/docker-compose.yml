@@ -1,5 +1,3 @@
-version: "3.7"
-
 services:
     entree_carto_dev:
         build:
@@ -14,6 +12,11 @@ services:
         environment:
             - BASE_URL=/explorer-les-cartes
             - SOURCE_MAP=true
+            # Matomo local (cf. ./matomo) : MATOMO_ENABLED=true docker compose ...
+            - VITE_MATOMO_ENABLED=${MATOMO_ENABLED:-false}
+            - VITE_MATOMO_FORCE=${MATOMO_ENABLED:-false}
+            - VITE_MATOMO_URL=${MATOMO_URL:-http://localhost:8084}
+            - VITE_MATOMO_SITE_ID=${MATOMO_SITE_ID:-1}
             - HTTP_PROXY=${HTTP_PROXY}
             - HTTPS_PROXY=${HTTPS_PROXY}
             - http_proxy=${HTTP_PROXY}

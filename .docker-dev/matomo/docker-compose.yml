@@ -1,0 +1,76 @@
+# Stack Matomo locale : visualiser les collectes de l'entrée carto en dev
+# Interface : http://localhost:8084 (admin / admin1234)
+# Installation automatique au 1er lancement (service matomo_init_dev)
+
+networks:
+    web_dev:
+        external: true
+
+volumes:
+    matomo_db_dev:
+    matomo_data_dev:
+
+services:
+    matomo_db_dev:
+        image: mariadb:11.4
+        container_name: cartesgouvfr-matomo-db-dev
+        command: --max-allowed-packet=64MB
+        environment:
+            - MARIADB_ROOT_PASSWORD=matomo
+            - MARIADB_DATABASE=matomo
+            - MARIADB_USER=matomo
+            - MARIADB_PASSWORD=matomo
+        healthcheck:
+            test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+            interval: 5s
+            timeout: 5s
+            retries: 20
+        volumes:
+            - matomo_db_dev:/var/lib/mysql
+        networks:
+            - web_dev
+
+    matomo_dev:
+        image: matomo:5-apache
+        container_name: cartesgouvfr-matomo-dev
+        depends_on:
+            matomo_db_dev:
+                condition: service_healthy
+        environment:
+            - MATOMO_DATABASE_HOST=cartesgouvfr-matomo-db-dev
+            - MATOMO_DATABASE_ADAPTER=mysql
+            - MATOMO_DATABASE_TABLES_PREFIX=matomo_
+            - MATOMO_DATABASE_USERNAME=matomo
+            - MATOMO_DATABASE_PASSWORD=matomo
+            - MATOMO_DATABASE_DBNAME=matomo
+        volumes:
+            - matomo_data_dev:/var/www/html
+        ports:
+        # - HOST:CONTAINER
+            - "8084:80"
+        networks:
+            - web_dev
+
+    # installation non interactive (idempotente) :
+    # super utilisateur + site "Explorer les cartes" (idSite=1, http://localhost:1235)
+    matomo_init_dev:
+        image: matomo:5-apache
+        container_name: cartesgouvfr-matomo-init-dev
+        depends_on:
+            - matomo_dev
+        environment:
+            - MATOMO_URL=http://cartesgouvfr-matomo-dev
+            - MATOMO_HOST=localhost:8084
+            - MATOMO_ADMIN_LOGIN=admin
+            - MATOMO_ADMIN_PASSWORD=admin1234
+            - MATOMO_ADMIN_EMAIL=admin@example.com
+            - MATOMO_SITE_NAME=Explorer les cartes (dev)
+            - MATOMO_SITE_URL=http://localhost:1235
+        volumes:
+            - matomo_data_dev:/var/www/html
+            - ./init.sh:/init.sh:ro
+        user: www-data
+        entrypoint: ["bash", "/init.sh"]
+        restart: "no"
+        networks:
+            - web_dev
