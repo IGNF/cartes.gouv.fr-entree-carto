@@ -73,6 +73,7 @@ export default defineConfig({
         /^(?!fr-).*/,    // safelist: ce qui ne commence pas par fr- (= purge les classes dsfr uniquement)
         /^fr-icon-ign-/, // préserver les icônes DSFR injectées par geopf-extensions-openlayers
         /^fr-btn--/,     // préserver toutes les classes fr-btn-- (utilisées par DsfrShare avec ::before/::after)
+        /^fr-alert--/,   // préserver les sévérités d'alerte (DsfrAlert construit `fr-alert--${type}` dynamiquement → icône ::before)
         /^fr-.+::/,      // préserver les sélecteurs avec pseudo-éléments
       ],
       variables: true, // supprime les variables css inutilisées
