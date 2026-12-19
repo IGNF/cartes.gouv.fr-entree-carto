@@ -88,7 +88,7 @@ const ALLOWED_COMPUTES = ["route", "isocurve", "profil", "elevationpath", "pieto
 const createVectorLayer = async (options) => {
   var vectorFormat = null;
   var vectorSource = null;
-  var vectorLayer = null;
+  var vectorLayer;
   
   var loader = (options.loader === undefined) ? true : options.loader;
   var extended = (options.extended === undefined) ? true : options.extended;
@@ -435,7 +435,7 @@ const createComputeLayer = async (options) => {
 const createServiceLayer = async (options) => {
   
   var createLayer = (options) => {
-    var tileLayer = null;
+    var tileLayer;
     
     if (typeof options.data === 'string') {
       options.data = JSON.parse(options.data);

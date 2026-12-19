@@ -96,7 +96,7 @@ var GetDocuments = {
     // Un compute est forcement un GeoJSON avec une property global : "geoportail:compute"
     // La property "geoportail:compute" contient un objet avec la propriété "type" qui peut être : 
     // "isochrone", "profil" ou "route | itineraire"
-    var promise = null;
+    var promise;
     var data = await this.getFileById(id);
     if (typeof data === "string") {
       try {

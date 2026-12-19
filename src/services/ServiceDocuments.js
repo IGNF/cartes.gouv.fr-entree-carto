@@ -223,7 +223,7 @@ var Documents = {
         return;
       }
       const gpId = layer.gpResultLayerId.toLowerCase();
-      var type = null;
+      var type;
 
       if (gpId.startsWith("bookmark:")) {
         const parts = layer.gpResultLayerId.split(":");

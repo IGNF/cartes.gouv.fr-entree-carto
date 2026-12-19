@@ -35,7 +35,7 @@ var SetDocuments = {
    * @returns {String} - mime-type
    */
   getMimeType : (format) => {
-    var mimeType = "";
+    var mimeType;
     switch (format.toLowerCase()) {
       case "json":
         mimeType = "application/json";
@@ -798,7 +798,7 @@ var SetDocuments = {
    * @returns {Promise} - { UUID, action : [added, updated, deleted], extra }
    */
   exportDocument : async function (obj) {
-    var error = null;
+    var error;
     var uuid = obj.uuid;
 
     if (!this.isValideLabel(obj.type)) {

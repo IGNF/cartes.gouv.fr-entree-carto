@@ -261,7 +261,7 @@ export const useMapStore = defineStore('map', () => {
   var permalink = computed(() => {
     // INFO
     // on exclue la route /embed
-    var permalinkUrl = "";
+    var permalinkUrl;
     var last = location.pathname.slice(-1);
     var path = (last === "/") ? location.pathname.slice(0, -1) : location.pathname;
     var realpath = path.replace(/\/logout|\/login/, "");
@@ -282,7 +282,7 @@ export const useMapStore = defineStore('map', () => {
   var permalinkShare = computed(() => {
     // INFO
     // on ajoute la route /embed
-    var permalinkShareUrl = "";
+    var permalinkShareUrl;
     var last = location.pathname.slice(-1);
     var path = (last === "/") ? location.pathname.slice(0, -1) : location.pathname;
     var realpath = path.replace(/\/logout|\/login/, "");

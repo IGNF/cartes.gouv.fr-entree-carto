@@ -34,8 +34,7 @@ export const useDataStore = defineStore('data', () => {
   const producers = ref([])
 
   const m_thematics = computed(() => {
-    let ret = []
-    ret = [...new Set(Object.values(m_layers.value)
+    let ret = [...new Set(Object.values(m_layers.value)
                 .flatMap(layer => layer?.thematic || [])
                 .filter(thematic => typeof thematic === 'string'))
           ].sort((a, b) => {
@@ -51,8 +50,7 @@ export const useDataStore = defineStore('data', () => {
   });
 
   const m_producers = computed(() => {
-    let ret = []
-    ret = [...new Set(Object.values(m_layers.value)
+    let ret = [...new Set(Object.values(m_layers.value)
                     .flatMap(layer => layer?.producer || [])
                     .filter(producer => typeof producer === 'string'))
           ].sort((a, b) => {

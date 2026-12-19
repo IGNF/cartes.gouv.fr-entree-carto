@@ -318,7 +318,7 @@ const onConfirmExportDocument = (format) => {
         o.extra.mimeType = results.mimeType;
       } catch (e) {
         console.error(e);
-        throw new Error("Failed to transform vector layer format");
+        throw new Error("Failed to transform vector layer format", { cause: e });
       }
     }
     return o;

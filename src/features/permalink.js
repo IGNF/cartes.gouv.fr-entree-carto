@@ -98,7 +98,7 @@ export const loadPermalink = (url) => {
  * http://localhost:5173/cartes.gouv.fr-entree-carto/?permalink=short&sid=76Z6EzXAPQ
  */
 export const loadShortPermalink = async (sid) => {
-  var data = null;
+  var data;
   try {
     if (!sid || typeof sid !== 'string' || !/^[a-zA-Z0-9_-]+$/.test(sid)) {
       throw new Error("Invalid sid parameter");
@@ -107,7 +107,7 @@ export const loadShortPermalink = async (sid) => {
     const documentUrl = new URL(`${sid}.json`, baseUrl);
     data = await getShortPermalinkDocument(documentUrl.toString());
   } catch (error) {
-    throw new Error("Erreur lors de la récupération du permalien court : " + error.message);
+    throw new Error("Erreur lors de la récupération du permalien court : " + error.message, { cause: error });
   }
   return data;
 };
@@ -118,7 +118,7 @@ export const loadShortPermalink = async (sid) => {
  * @returns {Promise} - Le contenu du fichier
  */
 const getShortPermalinkDocument = async (public_url) => {
-  var data = null;
+  var data;
   if (!public_url || typeof public_url !== 'string') {
     throw new Error("Invalid public_url parameter");
   }
@@ -132,7 +132,7 @@ const getShortPermalinkDocument = async (public_url) => {
     setShortPermalinkData(data);
 
   } catch (error) {
-    throw new Error("Erreur lors de la récupération du permalien court : " + error.message);
+    throw new Error("Erreur lors de la récupération du permalien court : " + error.message, { cause: error });
   }
   return data;
 };
