@@ -1,18 +1,21 @@
-version: '3.8'
-
 networks:
     web_dev:
         external: true
 
 services:
     doc_dev:
-        image: ghcr.io/ignf/cartes.gouv.fr-documentation:latest
+        image: ghcr.io/ignf/cartes.gouv.fr-documentation:v0.18.0
         container_name: cartesgouvfr-documentation-dev
         environment:
             - HTTP_PROXY=${HTTP_PROXY}
             - HTTPS_PROXY=${HTTPS_PROXY}
             - http_proxy=${HTTP_PROXY}
             - https_proxy=${HTTPS_PROXY}
+            # requis depuis la v0.18
+            - IAM_URL=https://sso.geopf.fr
+            - IAM_REALM=geoplateforme
+            - IAM_CLIENT_ID=cartes-gouv-public-dev
+            - GEOCAPTCHA_ENABLED=false
         ports:
             - "8082:8082"
         networks:

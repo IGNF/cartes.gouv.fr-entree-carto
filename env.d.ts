@@ -13,6 +13,11 @@ interface ImportMetaEnv {
   readonly IAM_DEBUG: string;
   readonly IAM_ENTREPOT_API_URL: string;
   readonly IAM_DISABLE: string;
+  readonly VITE_MATOMO_URL?: string;
+  readonly VITE_MATOMO_SITE_ID?: string;
+  readonly VITE_MATOMO_ENABLED?: 'true' | 'false';
+  readonly VITE_MATOMO_DEBUG?: 'true' | 'false';
+  readonly VITE_MATOMO_FORCE?: 'true' | 'false';
 }
 
 declare module 'virtual:pwa-register/vue' {

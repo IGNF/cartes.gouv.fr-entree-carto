@@ -1,5 +1,3 @@
-version: "3.7"
-
 services:
     entree_carto_dev:
         build:
@@ -14,6 +12,11 @@ services:
         environment:
             - BASE_URL=/explorer-les-cartes
             - SOURCE_MAP=true
+            # Matomo local (cf. ./matomo) : MATOMO_ENABLED=true docker compose ...
+            - VITE_MATOMO_ENABLED=${MATOMO_ENABLED:-false}
+            - VITE_MATOMO_FORCE=${MATOMO_ENABLED:-false}
+            - VITE_MATOMO_URL=${MATOMO_URL:-http://localhost:8084}
+            - VITE_MATOMO_SITE_ID=${MATOMO_SITE_ID:-1}
             - HTTP_PROXY=${HTTP_PROXY}
             - HTTPS_PROXY=${HTTPS_PROXY}
             - http_proxy=${HTTP_PROXY}
@@ -31,7 +34,7 @@ services:
           - web_dev
 
     catalog_dev:
-        image: ghcr.io/ignf/geonetwork-ui:v1.4.2
+        image: ghcr.io/ignf/geonetwork-ui:v1.7.4
         container_name: cartesgouvfr-catalog-dev
         environment:
             - HTTP_PROXY=${HTTP_PROXY}
@@ -41,7 +44,7 @@ services:
         ports:
             - "8080:8080"
         volumes:
-            - ./catalog/conf:/opt/rechercher-une-donnee/assets/configuration
+            - ./catalog/conf/default.toml:/opt/default.toml:ro
         networks:
             - web_dev
         # labels:
@@ -51,13 +54,18 @@ services:
         #     - "traefik.http.services.cartesgouvfr-catalog.loadbalancer.server.port=8080"
 
     doc_dev:
-        image: ghcr.io/ignf/cartes.gouv.fr-documentation:latest
+        image: ghcr.io/ignf/cartes.gouv.fr-documentation:v0.18.0
         container_name: cartesgouvfr-documentation-dev
         environment:
             - HTTP_PROXY=${HTTP_PROXY}
             - HTTPS_PROXY=${HTTPS_PROXY}
             - http_proxy=${HTTP_PROXY}
             - https_proxy=${HTTPS_PROXY}
+            # requis depuis la v0.18
+            - IAM_URL=https://sso.geopf.fr
+            - IAM_REALM=geoplateforme
+            - IAM_CLIENT_ID=cartes-gouv-public-dev
+            - GEOCAPTCHA_ENABLED=false
         ports:
             - "8082:8082"
         networks:
@@ -69,7 +77,7 @@ services:
             - "traefik.http.services.cartesgouvfr-documentation.loadbalancer.server.port=8082"
 
     app_dev:
-        image: ghcr.io/ignf/cartes.gouv.fr:0.12.4-beta.3
+        image: ghcr.io/ignf/cartes.gouv.fr:0.17.2
         container_name: cartesgouvfr-dev
         env_file:
             - ./cartes/.env.local

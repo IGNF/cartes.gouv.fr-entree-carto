@@ -3,6 +3,7 @@ import { useLogger } from 'vue-logger-plugin';
 import { useDataStore } from "@/stores/dataStore";
 import { useMapStore } from '@/stores/mapStore';
 import { useControlsOptions } from '@/composables/controls';
+import { useMatomo, MATOMO_CATEGORIES } from '@/plugins/Matomo';
 
 import { Catalog } from 'geopf-extensions-openlayers';
 
@@ -20,6 +21,7 @@ const emit = defineEmits(['ready']);
 const log = useLogger();
 const dataStore = useDataStore();
 const mapStore = useMapStore();
+const matomo = useMatomo();
 
 const emitter = inject('emitter');
 const map = inject(props.mapId);
@@ -91,6 +93,8 @@ const onCatalogLoaded = (e) => {
 }
 const onCatalogLayerAdd = (e) => {
   log.info("catalog:layer:add", e);
+  // stats : consultation d'une couche (ajout sur la carte depuis le catalogue)
+  matomo?.trackEvent(MATOMO_CATEGORIES.LAYERS, 'ajout-catalogue', `${e.name}$${e.service}`);
   var id = dataStore.getLayerIdByName(e.name, e.service);
   if (id) {
     mapStore.addLayer(id);
