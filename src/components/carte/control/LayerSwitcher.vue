@@ -558,6 +558,13 @@ watch(
 // largeur du panel
 .gpf-panel[id^="GPlayersList"] {
   width: $widget-panel-width-lg !important;
+
+  // aligne le panel avec le bouton du layerswitcher
+  // (2e widget du conteneur haut-droite, sous le bouton du catalogue)
+  @include min(sm) {
+    top: $widget-btn-size + $gap !important;
+    max-height: calc(100cqb - $widget-btn-size - $gap * 3) !important;
+  }
 }
 // panels multiple
 .gpf-panel[id^="GPlayersList"] ~ .gpf-panel {
